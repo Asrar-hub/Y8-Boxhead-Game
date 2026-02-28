@@ -204,9 +204,10 @@ setInterval(() => {
   for (const bullet of gameState.bullets) {
     for (const zombie of gameState.zombies) {
       if ((bullet.x - zombie.x) ** 2 + (bullet.y - zombie.y) ** 2 <= (ZOMBIE_RADIUS + 3) ** 2) {
+        const prevHp = zombie.hp;
         zombie.hp -= 1;
         bullet.life = 0;
-        if (zombie.hp <= 0) {
+        if (prevHp > 0 && zombie.hp <= 0) {
           gameState.score += 10;
         }
       }

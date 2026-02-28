@@ -222,8 +222,8 @@ const draw = () => {
     ctx.arc(player.x - camera.x, player.y - camera.y, 16, 0, Math.PI * 2);
     ctx.fill();
 
-    const lookX = (isMe ? input.aimX : 1) * 25;
-    const lookY = (isMe ? input.aimY : 0) * 25;
+    const lookX = (isMe ? input.aimX : (player.input && player.input.aimX) || 1) * 25;
+    const lookY = (isMe ? input.aimY : (player.input && player.input.aimY) || 0) * 25;
     ctx.strokeStyle = '#ffffff';
     ctx.lineWidth = 3;
     ctx.beginPath();
