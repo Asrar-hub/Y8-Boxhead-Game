@@ -1,0 +1,14 @@
+{
+  "name": "y8-boxhead-game",
+  "version": "1.0.0",
+  "description": "Mobile-optimized multiplayer Boxhead-style browser game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
